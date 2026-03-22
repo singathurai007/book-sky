@@ -1,0 +1,44 @@
+<button onclick="cli()">show</button>
+<div class="overlay"></div>
+<div class="pop">
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat animi unde rerum, eaque et consequatur culpa, enim ullam adipisci ipsum eveniet. Alias minima soluta laudantium animi vitae esse. Delectus, quaerat!</p>
+<button onclick="dele()">delete</button>
+</div>
+
+<style>
+   .overlay{
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    position:absolute;
+    top: 0%;
+    left: 0%;
+    opacity:0.8;
+    z-index:1;
+    display: none;
+   }
+   .pop{
+    position: absolute;
+    z-index:3;
+    background-color: white;
+    color:black;
+    width:45%;
+    right: 45%;
+    padding: 20px;
+    border-radius: 10px;
+    display:none;
+   }
+
+</style>
+<script>
+    var overlay=document.querySelector(".overlay")
+    var pop=document.querySelector(".pop")
+    function cli(){
+           overlay.style.display="block";
+            pop.style.display="block";
+    }
+    function dele(){
+         overlay.style.display="none";
+            pop.style.display="none";
+    }
+</script>
